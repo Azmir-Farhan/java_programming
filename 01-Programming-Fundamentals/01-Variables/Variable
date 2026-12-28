@@ -1,0 +1,62 @@
+public class Variable {
+
+    public static void main(String[] args) {
+
+        // 1. String Variables
+        String studentName = "Azmir";
+        String university = "University of Karachi";
+        String department = "UBIT";
+        String degree = "BSCS";
+
+        // 2. Integer Variables
+        int age = 20;
+        int semester = 3;
+        int totalCourses = 6;
+
+        // 3. Decimal Variables
+        double gpa = 3.60;
+        float attendance = 92.5f;
+
+        // 4. Character Variable
+        char grade = 'A';
+
+        // 5. Boolean Variables
+        boolean isEnrolled = true;
+        boolean isGraduated = false;
+
+        // 6. Constant Variable
+        final String COUNTRY = "Pakistan";
+
+        // 7. Variable Reassignment
+        gpa = 3.70;
+
+        // 8. Calculations
+        int nextSemester = semester + 1;
+        int ageAfterFiveYears = age + 5;
+
+        // 9. Display Information
+        System.out.println("===== STUDENT PROFILE =====");
+
+        System.out.println("Name: " + studentName);
+        System.out.println("University: " + university);
+        System.out.println("Department: " + department);
+        System.out.println("Degree: " + degree);
+        System.out.println("Country: " + COUNTRY);
+
+        System.out.println("\n===== ACADEMIC DETAILS =====");
+
+        System.out.println("Age: " + age);
+        System.out.println("Semester: " + semester);
+        System.out.println("GPA: " + gpa);
+        System.out.println("Grade: " + grade);
+        System.out.println("Attendance: " + attendance + "%");
+        System.out.println("Total Courses: " + totalCourses);
+
+        System.out.println("\n===== STATUS =====");
+
+        System.out.println("Enrolled: " + isEnrolled);
+        System.out.println("Graduated: " + isGraduated);
+        System.out.println("Next Semester: " + nextSemester);
+        System.out.println("Age After Five Years: " + ageAfterFiveYears);
+    }
+}
